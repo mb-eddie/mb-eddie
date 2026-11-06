@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Edgar (@mb-eddie)
 
-### API Security · OSINT Specialist · Red Team Operator
+### Mobile Application Security · OSINT Specialist · Offensive Security Researcher
 
 *"Be certain in an uncertain world."*
 
@@ -14,7 +14,7 @@
 
 ### 🕵️ Who I Am
 
-I sit at the intersection of intelligence work and offensive security — digging up what's hidden through OSINT, and stress-testing systems as a red team operator. Day to day, I'm equally comfortable tearing apart a mobile app's traffic as I am hardening a cloud pipeline.
+I make it my duty to handle intelligence work and offensive security — just finding  interesting stuff online through OSINT, and stress-testing systems as a red team operator. Occasionally , I'm equally comfortable and confident analyzing artifacts that make up a mobile application and finding pressure points and weaknesses. Of course to secure tomorrow 😎
 
 - 🕵️ **OSINT Specialist** — open-source investigations, background checks, and corporate due diligence, Insider threat analysis , anything intelligence
 - 🎯 **Red Team Operator** — mobile & API security testing, with server-side web pentesting as a core skill
