@@ -14,8 +14,6 @@
 
 ### 🕵️ Who I Am
 
-### 🕵️ Who I Am
-
 My work sits across intelligence gathering and offensive security: open-source investigation on one side, hands-on system testing on the other. I specialize in mobile application security — reverse engineering, dynamic analysis, and tracing how data actually moves through an app rather than how its documentation claims it does. More recently, I've extended that same testing discipline to LLMs, treating prompt injection and adversarial inputs as a new class of attack surface rather than a novelty. Of course, to secure tomorrow 😎
 
 - 🕵️ **OSINT Specialist** — open-source investigations, background checks, corporate due diligence, insider threat analysis — any problem that starts with "find out more."
